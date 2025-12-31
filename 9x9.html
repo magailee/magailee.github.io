@@ -1,0 +1,30 @@
+<div id = "note"></div>
+<div id = "output"></div>
+
+<input type="button" class='btnclass' value="Execute">
+
+<script>
+var btn = document.querySelector('.btnclass');
+
+
+btn.onclick = function(){
+  note.innerHTML = "Jason's first JavaScript program.</p>";
+
+const buffer = [];
+
+  for(let j = 1; j <= 9; j++){
+    for(let i = 2; i <= 9; i++){
+      if((i * j) < 10){
+        buffer.push(`${i} * ${j} = 0${i * j}　　`);
+      }
+      else{
+        buffer.push(`${i} * ${j} = ${i * j}　　`);
+      }
+      output.innerHTML = buffer.join(' ')
+    }
+
+  buffer.push(`<div> </div>`);
+  output.innerHTML = buffer.join(' ')
+  }
+};
+</script>
